@@ -227,4 +227,4 @@ The same rollback is used at the end of `03_constraint_tests.sql`: the row count
 - Transactions let you test changes safely and undo them with `ROLLBACK`.
 
 ## 👤 Author
-**Your Name** · [LinkedIn](https://www.linkedin.com/in/mahmuda-binte-sayeed/) · [GitHub](https://github.com/meemmahmuda)
+**Meem Mahmuda** · [LinkedIn](https://www.linkedin.com/in/mahmuda-binte-sayeed/) · [GitHub](https://github.com/meemmahmuda)
